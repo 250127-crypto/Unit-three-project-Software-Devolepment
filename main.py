@@ -5,4 +5,4 @@ number = input("Enter a number to double: ")
 result = number + number
 print("Your result is:", result)
 
-# test 2
+# test 1
